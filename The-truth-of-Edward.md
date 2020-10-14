@@ -1,9 +1,18 @@
 ### **THIS IS THE SKIN OF A KILLA BELLA**
+
 * Type of Edwards:
-1. Sparkly Edward
-1. Karen Edward
-1. Rushy Edward
-1. Serious Edward
+1. _Sparkly_ Edward
+1. _Karen_ Edward
+1. _Rushy_ Edward
+1. _Serious_ Edward
+
+Edwards have two attributes in common:
+* Charisma
+* Strength
+All of them have different, **choose wisely**.
+
+
+***
 
 
 Type of Edward | Charisma | Strength | Photo
