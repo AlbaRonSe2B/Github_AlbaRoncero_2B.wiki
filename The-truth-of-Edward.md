@@ -9,6 +9,7 @@
 Edwards have two attributes in common:
 * Charisma
 * Strength
+
 All of them have different, **choose wisely**.
 
 
